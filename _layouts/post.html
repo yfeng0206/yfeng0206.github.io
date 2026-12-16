@@ -4,7 +4,7 @@ layout: default
 <article class="page">
   <header class="page-head">
     <p class="post-meta">
-      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
+      <time datetime="{{ page.date | date_to_xmlschema }}">{% if page.local_date %}{{ page.local_date }}{% else %}{{ page.date | date: "%-d %B %Y" }}{% endif %}</time>
       {%- if page.categories.size > 0 %} &middot; {{ page.categories | join: ", " }}{% endif %}
     </p>
     <h1 class="page-title">{{ page.title }}</h1>

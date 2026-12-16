@@ -4,6 +4,7 @@ deck: "If a model learns by predicting hidden parts of an eye scan, which parts 
 description: "Photos and notes from presenting our retinal OCT poster at the NeurIPS 2026 GenAI for Health workshop in Sydney, with the paper and an I-JEPA inference demo."
 date: 2026-12-12 18:00:00 +1100
 section: blog
+local_date: "12 December 2026"
 categories: [conference]
 teaser: /assets/images/neurips-2026/oct-poster.jpg
 image: /assets/images/neurips-2026/oct-poster.jpg

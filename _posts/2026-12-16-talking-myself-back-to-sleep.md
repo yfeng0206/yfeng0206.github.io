@@ -5,6 +5,7 @@ description: "A morning thought, a glass of orange juice and the curious feedbac
 date: 2026-12-16 15:00:00 +1100
 categories: [essay]
 section: blog
+local_date: "16 December 2026"
 teaser: /assets/images/morning/brain-at-sunrise.jpg
 image: /assets/images/morning/brain-at-sunrise.jpg
 ---
