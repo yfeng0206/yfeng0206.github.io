@@ -1,28 +1,4 @@
----
-title: "Training Log: I-JEPA Self-Supervised Pretraining for OCT Glaucoma"
-deck: "The early-phase training log: LR instability, an early-stop bug, and a slice-level collapse."
-teaser: /assets/images/ijepa-probe-ranking.png
-date: 2026-03-18
-categories:
-  - research
-tags:
-  - medical-ai
-  - self-supervised-learning
-  - computer-vision
-  - oct
-  - glaucoma
-redirect_from:
-  - /research/ijepa-oct-training-log/
----
-
-
-Self-supervised pretraining using [I-JEPA](https://github.com/facebookresearch/ijepa) on [Harvard FairVision](https://github.com/Harvard-Ophthalmology-AI-Lab/FairVision) OCT data for binary glaucoma classification. Builds on our [SLIViT reproduction](/writing/slivit-glaucoma-training-log/).
-
-[GitHub Repo](https://github.com/yfeng0206/I-JEPA_3D_OCT){: .btn .btn--primary}
-
-> **Update (December 2026).** I presented our [retinal OCT poster at NeurIPS](/writing/neurips-2026-retinal-oct/). With brightness-guided rectangles, the frozen MeanPool probe reached 0.8855 test AUC. Fine-tuning separately reached 0.8947. The [project page](/research/ijepa-3d-oct/) explains the two evaluations and links to the demo.
-
-> **Update (May 2026).** The production encoder used in our current results is **random-init I-JEPA ViT-B/16 trained 100 epochs** on 600K OCT slices, not the ImageNet→SSL ep32 checkpoint discussed below. With LLRD γ=0.5 fine-tuning, all three slice-aggregation probes (AttentiveProbe d=1, CrossAttnPool, MeanPool) reach **0.886-0.888 Test AUC**, tied within 0.001, a finding that probe architecture is noise once the encoder is fine-tuned. Headline results, the 2x3 probe-architecture ablation with bootstrap CI, and the interpretability analysis (window occlusion, OD/OS mirror test, fp16 fix) live on the [project page](/research/ijepa-3d-oct/) and the [I-JEPA_3D_OCT repo](https://github.com/yfeng0206/I-JEPA_3D_OCT). The sections below remain useful as the early-phase training log: Run 1 LR=0.0005 instability, Run 2 early-stop bug, Run 3 convergence, the slice-level collapse, and the original ImageNet-init experiments.
+These March 2026 experiments follow our [SLIViT reproduction](/writing/slivit-glaucoma-training-log/). They document the training failures and ImageNet experiments that preceded the study. We trained the encoders used in the paper from random initialization.
 
 ## Motivation
 
@@ -71,7 +47,7 @@ Three key design choices for slice-level:
 2. **Sampled context block** - a contiguous 75–90% block (not all non-target positions) to prevent trivial interpolation
 3. **Block-wise batch repetition** - maintains correct alignment across the multi-mask training loop
 
-## Results
+## Early training results
 
 ### Slice-Level: Representation Collapse
 

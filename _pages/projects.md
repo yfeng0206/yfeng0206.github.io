@@ -17,6 +17,6 @@ redirect_from:
   <div class="compact-body">
     <a href="/research/ijepa-3d-oct/">Where to predict in retinal OCT?</a>
     <span class="compact-desc">How we chose which parts of an eye scan to hide during I-JEPA training.</span>
-    <span class="project-links"><a href="/writing/neurips-2026-retinal-oct/">Workshop poster</a> &middot; <a href="https://www.youtube.com/watch?v=wsn-pkinox8">Inference demo</a></span>
+    <span class="project-links"><a href="/research/ijepa-3d-oct/#demo">Explore the masks</a> &middot; <a href="/research/ijepa-3d-oct/#poster">Poster session</a></span>
   </div>
 </div>

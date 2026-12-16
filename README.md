@@ -55,6 +55,9 @@ _pages/
 _research/               2 items, full entries with teasers
 _projects/               6 items, compact rows, grouped by `group`
 _posts/                  section: blog goes on /blog/, other writeups on /projects/
+_layouts/oct.html        OCT project with the workshop photos and historical notes
+_data/oct.yml            OCT strategy labels and published checkpoint results
+_data/oct_masks.json     16x16 placement guides and proposed target groups (Fig. 1)
 _data/
   navigation.yml         Home, Research, Project, Blog, CV
   work.yml               Experience timeline on the home page
@@ -62,7 +65,9 @@ _data/
 _layouts/                default, home, page, post, work, worklist,
                          researchindex, postlist
 _includes/work-row.html  Shared listing row (full and compact variants)
-assets/css/main.scss     The entire stylesheet
+assets/css/main.scss     Shared stylesheet
+assets/css/oct.css       Standalone paper styling, loaded only on the OCT page
+assets/js/oct.js         OCT comparison, result controls and video dialog
 assets/resume/           CV print source (HTML) + generated PDF and PNG
 tools/                   validate_site.py, css_audit.py, render_resume.py
                          (excluded from the build)
@@ -82,6 +87,20 @@ tools/                   validate_site.py, css_audit.py, render_resume.py
 - **Do not duplicate facts** across Home, Research and the CV. Home carries the
   bio and experience summary; Research carries the work; the CV PDF is the
   complete record.
+
+## OCT project
+
+Keep the paper, presentation, training log and paper figure at
+`/research/ijepa-3d-oct/`. The former writing routes redirect into this page.
+The interactive uses the cropped OCTDL scan embedded in the authors’
+[illustration](https://github.com/yfeng0206/I-JEPA_3D_OCT/blob/347986ec29cd94727c330e324b17751d1f96a263/paper/genai4health2026/figures/fig_oct_target_selection.svg).
+The original is Kulyabin et al., [OCTDL, Figure 1](https://arxiv.org/abs/2312.08255v3)
+([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), cropped, converted to
+grayscale and downsampled to 256x256. The five policies are transcribed from the
+[preprint’s Figure 1](https://arxiv.org/html/2611.17586v1#S0.F1). Each group uses
+row-major patch IDs from 0 to 255. The two soft guides approximate the printed
+yellow tint. Only the test AUC chart uses [Table 2](https://arxiv.org/html/2611.17586v1#S5.T2).
+The page loads no checkpoint and makes no clinical predictions.
 
 ## Research status
 

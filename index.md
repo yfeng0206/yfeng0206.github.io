@@ -16,4 +16,4 @@ UPenn in 2027.
 My interests are in neuroscience, zoology, the humanities, deep learning (computer vision and
 representation learning), and robotics and automation.
 
-In December 2026 I [presented our retinal OCT poster](/writing/neurips-2026-retinal-oct/) at the GenAI for Health workshop at NeurIPS in Sydney.
+In December 2026 I [presented our retinal OCT poster](/research/ijepa-3d-oct/#poster) at the GenAI for Health workshop at NeurIPS in Sydney.

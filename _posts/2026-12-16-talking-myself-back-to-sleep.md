@@ -1,7 +1,7 @@
 ---
 title: "Who Am I Talking to When I Talk Myself Back to Sleep?"
-deck: "I woke up with unfinished work on my mind. One sentence made the anxiety disappear. How did I manage to convince myself?"
-description: "A morning thought, a glass of orange juice and the curious feedback loop between what I want, how I feel and what I tell myself."
+deck: "I knew I had work to finish. I also knew I’d work better after some more sleep. Why did I have to explain that to myself?"
+description: "Why did I have to talk myself into going back to sleep? A personal essay about noticing a thought, working out where it came from and changing how it felt."
 date: 2026-12-16 15:00:00 +1100
 categories: [essay]
 section: blog
@@ -14,130 +14,61 @@ image: /assets/images/morning/brain-at-sunrise.jpg
   <img src="/assets/images/morning/brain-at-sunrise.jpg" width="1440" height="686" alt="An engraved blue brain resting on a striped pillow as an orange sun rises behind it.">
 </figure>
 
-I wake up in the morning and notice something interesting going on in my brain.
+I woke up one morning feeling like I could use a little more sleep. Just as I was about to doze off again, I remembered some work I hadn’t finished.
 
-I'm still tired. I'd like to sleep a little longer. Then, out of nowhere, a thought pops into my head.
+What caught my attention was the little gap between remembering the work and feeling anxious about it. I could tell which came first. And the anxiety had a very particular quality to it, as if someone had asked me a question and was still waiting for an answer. The weird thing was that *I still have work to do* wasn’t a question.
 
-*I still have work to finish.*
+I answered it anyway. *If I sleep a little longer, I’ll have more energy to work on it later.*
 
-A moment later, I feel anxious.
+The anxiety went away almost immediately. I was lying there wondering why I’d had to put that into words. I already knew I was tired. I knew I’d work better if I got some sleep. Who exactly had I just convinced?
 
-I can actually distinguish the two events. First the thought, then the feeling. The weird thing is that the thought was a statement, but lying there, I felt as though I'd been asked a question and hadn't answered it.
+My first instinct was to say that my subconscious had reminded me about the work and my conscious mind had talked it into letting me sleep. It’s funny how quickly the words I had available to me decided how many parts my mind was going to have.
 
-I want the feeling to go away so I can go back to sleep. So I tell myself, *If I sleep a little longer now, I'll have more energy to do the work later.*
+For one thing, I was perfectly conscious of the thought about work. I just hadn’t chosen to have it. And if I was going to divide things up that way, where would I put the part of me that wanted the anxiety to go away? That came up on its own, too.
 
-Almost immediately, the anxiety disappears.
+## The orange juice
 
-I'm still in bed. I've done exactly the same amount of work as I had a few seconds ago. All I've done is put together a sentence, in my head, for an audience of one.
+Try thinking of a fruit. When I did this, the first thing that came to mind was an orange.
 
-Who exactly was I talking to? And how did I manage to convince myself of something I presumably already knew?
-
-## I already had words for it
-
-My first explanation came pretty easily. My subconscious brought up the work and made me anxious. My conscious mind talked it into letting me sleep.
-
-Then I caught myself doing something I think I do quite often. I had two words available to me, *conscious* and *subconscious*, and I'd immediately divided my experience into two parts to fit them.
-
-Take that first thought. Was I conscious of it? Yes. Did I consciously decide to think it? No.
-
-I'd used almost the same word to ask two different questions.
-
-And where would I put the desire to get rid of the anxiety? That came up just as spontaneously as the anxiety itself. By the time I started deliberately reasoning, I already knew what I wanted my reasoning to accomplish.
-
-## Why an orange?
-
-Try thinking of a fruit.
-
-When I did this, I thought of an orange. I could tell you why straight away. I'd had orange juice that morning, so it was at the top of my mind.
+I had an explanation ready. I’d had orange juice that morning, so of course oranges were on my mind. But I don’t remember thinking about breakfast until I was trying to explain why I’d picked an orange.
 
 <figure>
   <img src="/assets/images/morning/orange-and-memory.jpg" width="1440" height="600" loading="lazy" alt="A curl of peel runs from an orange beside a glass of juice into a fold of the brain.">
 </figure>
 
-But did I remember drinking the juice and then pick an orange? Or did the orange pop up first, followed by a very convincing explanation involving breakfast?
+I found [an experiment](https://pubmed.ncbi.nlm.nih.gov/40526216/) that came surprisingly close to this. Researchers gave people words to prompt them to recall personal memories. Later, when they were asked to name examples of things in a category, those memories influenced which examples they gave.
 
-I'm much more confident about the connection than I am about the order.
+So I’m happy to stick with the orange juice explanation. What I can’t tell you is how my brain arrived at “orange.” I didn’t watch it go through a list of fruits, rule out a banana and settle on an orange. By the time I had anything to observe, I already had my answer.
 
-There's a [memory experiment](https://pubmed.ncbi.nlm.nih.gov/40526216/) surprisingly close to this. People recalled personal memories prompted by words, then did a task that involved naming examples of things in a category. Recalling those memories influenced which examples came to mind.
+I’m a little less sure about my explanation for the anxiety. I’d have said I was anxious because I had unfinished work. But I still had unfinished work a few seconds later, when I felt fine.
 
-So the juice is a pretty good guess. Even if I'm right, there's a difference between being able to explain the connection and having watched my brain make it.
+If I told my mom and dad what I was worried about, I can imagine them saying, “Why are you even worrying about that?” Depending on what the work was, I might have to spend quite a while explaining to them why it mattered. I hadn’t had to explain any of that to myself. To me, it seemed obvious.
 
-That got me thinking about the unfinished work again. I was so sure I knew why I felt anxious. How much of that explanation had I actually witnessed?
-
-## “Why are you even worrying about that?”
-
-Sometimes you tell your mum and dad about something that's been keeping you up, and you can almost hear their response before you've finished explaining it.
-
-*Why are you even worrying about that? Go back to sleep.*
-
-In their view of the world, the thing you're worried about might be relatively unimportant. You could agree on every detail, right down to the deadline, and still disagree about whether it's worth losing ten minutes of sleep over.
-
-I find it much easier to recognise someone else's worldview than my own. When my parents tell me something can wait, I can see how their experiences might have led them to that conclusion. When I feel that same thing is urgent, it just feels urgent.
-
-I can imagine how easily I could get stuck there. If I'm this anxious about the work, surely it must need my attention right now. And once I've convinced myself of that, how am I supposed to relax?
+That’s usually how I notice a difference in worldview. I can see my parents making a judgment about how important something is. It takes me a little longer to realize I’ve made one too.
 
 <figure class="loop-figure">
   <img src="/assets/images/morning/worry-loop.svg" width="420" height="248" loading="lazy" alt="Thinking I need to work now makes me anxious. If I take the anxiety as evidence of urgency, the thought gets stronger.">
-  <figcaption>One way I could wind myself up. The feeling becomes evidence for the thought that prompted it.</figcaption>
+  <figcaption>One way I can get stuck is to take the anxiety itself as proof that the work is urgent.</figcaption>
 </figure>
 
-## Where does the wanting come from?
+## I wanted to go back to sleep
 
-Hunger seems like a good place to start. I don't sit down, calculate how much energy I've used since breakfast and decide it's time to feel hungry. At some point I find myself thinking about lunch.
+I got curious about where a desire comes from in the first place. With hunger, at least, I have some idea of what I’d go looking for. The [brainstem and hypothalamus](https://pmc.ncbi.nlm.nih.gov/articles/PMC9721532/) help integrate signals from the body about its energy needs. It’s a longer stretch from there to explaining how I came to care so much about finishing a particular piece of work.
 
-The [hypothalamus and brainstem](https://pmc.ncbi.nlm.nih.gov/articles/PMC9721532/) help integrate signals from the body about its energy needs. Elsewhere, activity in areas including the [ventral striatum and ventromedial prefrontal cortex](https://pubmed.ncbi.nlm.nih.gov/23507394/) tracks how much we value different things, from food to money.
+One clue comes from [a brain imaging study](https://pubmed.ncbi.nlm.nih.gov/25931002/) that compared what happened when people thought about their personal goals, imagined the future or let their minds wander. All three involved some of the same areas in what’s called the default mode network. I’d been thinking of a goal as something I deliberately direct my attention toward. Here I was, half asleep, and my attention had found its way back to the goal all on its own. The study gives me some idea of what those two ways of thinking have in common. It can’t tell me why that particular thought turned up when it did.
 
-What fascinates me is how far that takes us from lunch. Nobody is born wanting to finish a particular project. Somewhere along the way, I came to care enough about one that a reminder of it could keep me awake.
+I sometimes wish I could switch off that desire to get things done. Then I get stuck on the wording again. Even wanting to be free of desire is a desire. At the very least, I want some peace and quiet.
 
-And where did the reminder come from? [Brain imaging studies](https://pubmed.ncbi.nlm.nih.gov/25931002/) have found that thinking about personal goals, imagining the future and letting the mind wander all draw on parts of what's called the default mode network. There's an overlap between the brain activity involved in thinking about what matters to me and what happens when I let my thoughts drift.
+I’ve had a similar experience with advertising. I can tell you exactly what an ad is doing to make me want something and still want to buy it. Understanding where the urge might have come from helps when I’m deciding whether to act on it. It does surprisingly little for the urge itself.
 
-That still leaves me wondering why, of all the things I care about, this particular piece of work came to mind in the few seconds between waking up and trying to go back to sleep.
-
-## What if I just stopped wanting things?
-
-There's a small problem I keep running into with that idea.
-
-*I want to stop wanting things.*
-
-There it is again.
-
-Even if I managed to give up every ambition that kept me awake, I'd still have a pretty strong desire to be left in peace.
-
-I can see the same thing happening when an ad makes me want to buy something. I can recognise exactly what the marketing is doing, explain why it's working on me and still want the thing. Knowing where a desire might have come from gives me a chance to decide what to do with it.
-
-I suspect wanting will always have some say in what I do. What interests me is whether I can use the energy behind an immediate urge to help me get somewhere I want to be over a much longer period of time.
-
-Take my desire to do good work. It could get me out of bed every time an unfinished task crosses my mind. That very same desire could get me to protect my sleep, especially if I want to keep doing work I care about for the next twenty years.
-
-And here's something funny about the argument that worked on me that morning. Apparently, to give myself permission to sleep, I had to make a business case for it.
-
-When did I decide that being tired wasn't enough of a reason?
-
-## How the feeling changed the thinking
-
-Initially, I would have described the whole experience as the logical part of my brain calming down the emotional part. But if I go back a step, **what got me to start reasoning in the first place?**
-
-I felt anxious. I didn't like how that felt. I wanted to sleep. Those feelings gave me a problem to think about, and they influenced which argument I went looking for.
-
-Had I wanted to get out of bed, I could have made an equally reasonable argument. *If I start now, I'll finish earlier and have the rest of the day to myself.*
-
-Same facts. Same ability to reason. A different desire, and suddenly I'm making the opposite case.
+That morning I’d managed to put the desire to finish my work to use. If I cared about doing a good job later in the day, getting some more sleep made sense. What I’d been taking for granted was the word *now*. It wasn’t even in the original thought.
 
 <figure class="loop-figure">
-  <img src="/assets/images/morning/rest-loop.svg" width="420" height="300" loading="lazy" alt="The work reminder made me anxious. Wanting to sleep prompted me to reason that rest would help me work later. The same reminder then felt less urgent, and the anxiety eased.">
-  <figcaption>What happened that morning. How I felt shaped my reasoning, and my reasoning changed how I felt.</figcaption>
+  <img src="/assets/images/morning/rest-loop.svg" width="420" height="300" loading="lazy" alt="The reminder made me anxious. Wanting to sleep prompted me to reason that rest would help me work later. The reminder felt less urgent, and the anxiety eased.">
 </figure>
 
-There's a name for changing how you feel by reconsidering what a situation means. Psychologists call it [cognitive reappraisal](https://pubmed.ncbi.nlm.nih.gov/37221088/). The bit I keep coming back to is the feedback loop between logic and emotion.
+Psychologists call this kind of change in how you interpret a situation [cognitive reappraisal](https://pubmed.ncbi.nlm.nih.gov/37221088/). I was ready to give logic all the credit for calming me down until I considered how easily I could have argued the other way. *If I get up and finish it now, I’ll have the rest of the day to myself.* That sounds perfectly reasonable to me, too.
 
-I cared about the work, so the thought of leaving it unfinished made me anxious. I cared about how I felt, so I thought about it some more. By the time I came back to the original thought, I could still agree with every word of it.
+I suspect wanting to go back to sleep had quite a bit to do with which argument I came up with. That’s the feedback loop I find so fascinating. How I felt influenced the argument I made, and the argument changed how I felt.
 
-*I still have work to finish.*
-
-Only now I could go back to sleep.
-
-I find the brain absolutely fascinating. In the space of a few seconds, mine had come up with a concern, felt the need to answer it, constructed an argument and found its own argument convincing.
-
-Then it got curious about how it had done all of that.
-
-All I wanted was a little more sleep.
+I still don’t know who I was talking to. But by the time I was done, I could think *I still have work to do* without hearing *get up*.
