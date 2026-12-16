@@ -24,7 +24,7 @@ layout: default
       <div>
         <h3 class="work-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
         <p class="work-meta">
-          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time>
+          <time datetime="{{ post.date | date_to_xmlschema }}">{% if post.local_date %}{{ post.local_date }}{% else %}{{ post.date | date: "%-d %B %Y" }}{% endif %}</time>
           {%- if post.categories.size > 0 %} &middot; {{ post.categories | join: ", " }}{% endif %}
         </p>
         {%- if post.deck %}<p class="work-desc">{{ post.deck }}</p>{% endif %}
