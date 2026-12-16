@@ -28,6 +28,7 @@ layout: default
   <h2 class="section-head" id="writeups">Writeups</h2>
   <p class="section-note">Longer notes on what I actually ran and what happened.</p>
   {%- for post in site.posts %}
+    {%- if post.section == 'blog' %}{% continue %}{% endif %}
     <div class="work-item">
       {%- if post.teaser %}
       <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img class="work-thumb" src="{{ post.teaser | relative_url }}" alt="" loading="lazy"></a>

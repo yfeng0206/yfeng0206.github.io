@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-labelledby="title desc">
+  <title id="title">How reasoning and emotion fed back into each other that morning</title>
+  <desc id="desc">The reminder about work made me anxious. Wanting to feel settled prompted a reply that rest would help me work later. That changed how urgent the same reminder felt, and my anxiety eased.</desc>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10 2 5Z" fill="#273450"/>
+    </marker>
+    <marker id="return" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10 2 5Z" fill="#b64b14"/>
+    </marker>
+  </defs>
+  <rect width="420" height="300" rx="8" fill="#fff7e9"/>
+  <g fill="none" stroke="#273450" stroke-width="1.8" stroke-linecap="round" marker-end="url(#tip)">
+    <path d="M315 36 Q356 46 356 95"/>
+    <path d="M356 161 Q356 215 312 219"/>
+    <path d="M108 219 Q66 215 66 169"/>
+  </g>
+  <path d="M66 88 Q66 46 105 36" stroke="#b64b14" stroke-width="2" fill="none" marker-end="url(#return)"/>
+  <g fill="#18294a" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" text-anchor="middle">
+    <text x="210" y="41">I have work to finish.</text>
+    <text x="356" y="124">I feel<tspan x="356" dy="21">anxious.</tspan></text>
+    <text x="210" y="215">I want to settle down<tspan x="210" dy="21">and go back to sleep.</tspan></text>
+    <text x="66" y="112">Rest will<tspan x="66" dy="21">help me</tspan><tspan x="66" dy="21">work later.</tspan></text>
+    <text x="210" y="150" font-style="italic" fill="#9b3d0c">It can wait.</text>
+  </g>
+  <g stroke-linecap="round" stroke-width="1.5">
+    <path d="M185 114a25 25 0 0 1 50 0" fill="#f28b32"/>
+    <path d="M171 115H249M183 120H234M204 125H221" stroke="#18294a"/>
+    <path d="M210 82V73M190 88L184 80M230 88L236 80M179 102L170 98M241 102L250 98" stroke="#b64b14"/>
+  </g>
+  <path d="M69 255H351" stroke="#d7bea1"/>
+  <text x="210" y="281" fill="#18294a" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-style="italic" text-anchor="middle">Same work, less anxiety.</text>
+</svg>

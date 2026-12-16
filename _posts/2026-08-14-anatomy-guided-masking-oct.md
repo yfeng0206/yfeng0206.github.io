@@ -1,6 +1,6 @@
 ---
 title: "Anatomy-shaped Masking for OCT I-JEPA"
-deck: "+0.007 AUC from changing mask shape rather than location, and the two metrics that almost hid it."
+deck: "Earlier experiments on target shape, masking budgets and the metrics we had to revisit before NeurIPS."
 teaser: /assets/images/sel-oct.jpg
 date: 2026-08-14
 categories:
@@ -16,6 +16,8 @@ redirect_from:
 ---
 
 
+> **December 2026 update.** I presented the [workshop comparison in Sydney](/writing/neurips-2026-retinal-oct/). The 0.8947 fine-tuning result below used intensity-guided rectangles (CENTROID). The frozen comparison reached 0.8855. The broader study showed that target area and visible context also varied, so my earlier interpretation of shape alone was too strong. See the [updated project](/research/ijepa-3d-oct/) and [OCT inference video](https://www.youtube.com/watch?v=wsn-pkinox8).
+
 I-JEPA learns by hiding parts of an image and predicting them in representation space. The masks it hides are uniformly-placed rectangles, which is a sensible default for ImageNet. On retinal OCT it is close to the worst possible choice: the retina occupies about 17.6% of the image, so most of what a random rectangle hides is vitreous and background, and most of the prediction budget is spent learning that empty space stays empty.
 
 This post is about fixing that, and about being careful enough to know which part of the fix actually did the work.
@@ -25,7 +27,7 @@ This post is about fixing that, and about being careful enough to know which par
 
 ## Result
 
-**0.8947 Test AUC** on the 3,000-volume held-out FairVision test split, from a fine-tuned MeanPool probe on an anatomy-masked encoder. The random-masking encoder reaches 0.8878.
+**0.8947 Test AUC** on the 3,000-volume held-out FairVision test split, from a fine-tuned MeanPool probe on the CENTROID encoder. The equivalent random-masking MeanPool run reaches 0.8868. The best random run across probes reaches 0.8878.
 
 ![Best downstream Test AUC: anatomy-guided masking 0.8947 vs random-masking I-JEPA 0.8878](/assets/images/ijepa-oracle-headline.png)
 
@@ -44,14 +46,14 @@ The gain is largest in the frozen regime and shrinks under fine-tuning, which is
 
 It is tempting to write this up as "we used a segmentation prior to guide masking." That claim would be too broad, and it would not be ours. Using an off-the-shelf retinal segmenter (MIRAGE) to decide *where* targets go is the obvious move and it is not the interesting part.
 
-The contribution is narrower: **target shape**. Instead of placing rectangles on the retina, we shape connected, irregular targets to the tissue itself.
+The question for this short experiment was whether changing the shape of the targets would help. We tested connected, irregular targets that follow the tissue.
 
 To make that distinction measurable, both arms use MIRAGE and differ only in geometry:
 
 - `mirage_envelope` - MIRAGE places ordinary **rectangular** I-JEPA targets on the retina
 - `mirage_anatomy` - MIRAGE **shapes** connected, irregular targets to the tissue
 
-Both arms share identical weights through epoch 27 and diverge only over epochs 28-30, so nothing but the mask differs:
+Both arms share identical weights through epoch 27 and diverge only over epochs 28-30, with different masking policies and different amounts of visible context.
 
 | Arm | Test AUC (5 probe seeds) |
 |:----|:------------------------:|
