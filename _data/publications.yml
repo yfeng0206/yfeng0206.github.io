@@ -1,20 +1,26 @@
 - title: "Where to Predict in Retinal OCT? Anatomy-Guided Target Selection for I-JEPA"
   authors: "**Y. Feng**, W. T. Lau"
   venue: "NeurIPS 2026 Workshop on GenAI for Health"
-  venue_short: "NeurIPS Workshop"
+  venue_short: "Workshop poster"
   year: 2026
-  role: "first author"
+  role: "first author and presenter"
   url: "https://openreview.net/forum?id=niWjFtDTPA"
   link_label: "OpenReview"
   links:
     - title: "Project"
       url: /research/ijepa-3d-oct/
+    - title: "Poster session"
+      url: /writing/neurips-2026-retinal-oct/
+    - title: "Video"
+      url: "https://www.youtube.com/watch?v=wsn-pkinox8"
+    - title: "arXiv"
+      url: "https://arxiv.org/abs/2611.17586"
     - title: "Code"
       url: "https://github.com/yfeng0206/I-JEPA_3D_OCT"
   teaser: /assets/images/sel-oct-jepa.jpg
   teaser_alt: "Figure 1 from the paper: an eye scan with prediction targets placed at random, a guide computed from image brightness, and targets placed on the retina using that guide"
   teaser_credit: "Figure 1 from the paper. OCT image from OCTDL (Kulyabin et al.), CC BY 4.0."
-  summary: "A model that learns from eye scans by filling in hidden parts spots glaucoma better when those parts sit on the retina rather than anywhere in the image. A simple brightness-based guide is enough to pick them."
+  summary: "We used image brightness to guide a model toward retinal tissue during training. In our initial comparison, this simple approach gave the best glaucoma classification result with a frozen encoder."
 
 - title: "Evolution of Humanoid Locomotion Control"
   authors: "Y. Gu, G. Shi, ... **Y. Feng**, ... H. Su, K. Sreenath"

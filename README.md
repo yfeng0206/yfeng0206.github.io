@@ -48,14 +48,15 @@ index.md                 Home: bio, links row, Experience, Full CV link
 _pages/
   research.md            /research/  publications + active research
   projects.md            /projects/  projects, grouped, plus Writeups
+  blog.md                /blog/  personal essays, newest first
   cv.md                  /cv/        rendered CV image linked to the PDF
   bookshelf.md           /bookshelf/ redirects home (archived feature)
   404.md
 _research/               2 items, full entries with teasers
 _projects/               6 items, compact rows, grouped by `group`
-_posts/                  4 writeups, surfaced on /projects/
+_posts/                  section: blog goes on /blog/, other writeups on /projects/
 _data/
-  navigation.yml         Home, Research, Project, CV
+  navigation.yml         Home, Research, Project, Blog, CV
   work.yml               Experience timeline on the home page
   publications.yml       Papers on /research/, newest first
 _layouts/                default, home, page, post, work, worklist,
@@ -100,7 +101,7 @@ holds figure attribution. Add new papers to the CV HTML too and regenerate it.
 ## URLs
 
 Every pre-rebuild URL is preserved with `jekyll-redirect-from`:
-`/about/` -> `/`, `/blog/` and `/writing/` -> `/projects/`, `/resume/` -> `/cv/`,
+`/about/` -> `/`, `/writing/` -> `/projects/`, `/resume/` -> `/cv/`,
 `/portfolio/` and `/publications/` -> `/research/`, each
 `/portfolio/<item>/` -> its new page, and old `/research/<post>/` -> `/writing/<post>/`.
 Post URLs are `/writing/<slug>/` and must not change.

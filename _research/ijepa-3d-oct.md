@@ -1,65 +1,66 @@
 ---
-title: "Anatomy-shaped Masking for Self-Supervised OCT"
-deck: "Shaping I-JEPA prediction targets to retinal tissue instead of placing them at random reaches 0.8947 test AUC on glaucoma classification, against 0.8878 for random masking, and wins at every probe and training regime."
-summary: "Teaching a model to read eye scans by having it study the retina itself instead of random patches of the image. It detects glaucoma more accurately than the standard approach."
+title: "Where to predict in retinal OCT?"
+deck: "We trained I-JEPA to learn from retinal scans by choosing which regions it had to predict. How much guidance did the model need?"
+summary: "A simple brightness guide helped us place prediction targets on retinal tissue in OCT scans."
 period: "2026"
-collaborators: "with WT Lau (PhD), Columbia"
+collaborators: "with Wai Tak Lau"
 status: "Published"
 teaser: /assets/images/sel-oct.jpg
+image: /assets/images/neurips-2026/oct-poster.jpg
 order: 1
 featured: true
 redirect_from:
   - /portfolio/ijepa-3d-oct/
 links:
-  - title: "Paper on OpenReview"
+  - title: "Workshop paper"
     url: "https://openreview.net/forum?id=niWjFtDTPA"
+  - title: "OCT inference video"
+    url: "https://www.youtube.com/watch?v=wsn-pkinox8"
   - title: "GitHub"
     url: "https://github.com/yfeng0206/I-JEPA_3D_OCT"
   - title: "Checkpoints"
     url: "https://huggingface.co/yfeng0206/ijepa-3d-oct-checkpoints"
-  - title: "Masking writeup"
-    url: "/writing/anatomy-guided-masking-oct/"
-facts:
-  - title: "Stack"
-    text: "PyTorch, ViT-B/16, I-JEPA, MIRAGE, DDP"
-  - title: "Data"
-    text: "Harvard FairVision, 600K OCT slices (SSL), 10K volumes (eval)"
-  - title: "Best result"
-    text: "0.8947 Test AUC (anatomy-shaped masking, fine-tune)"
-  - title: "Contribution"
-    text: "Anatomy-shaped connected mask targets"
 ---
 
-Self-supervised pretraining with [I-JEPA](https://github.com/facebookresearch/ijepa) (Assran et al., CVPR 2023) on [Harvard FairVision](https://github.com/Harvard-Ophthalmology-AI-Lab/FairVision) OCT data, evaluated via frozen probe + fine-tune on binary glaucoma classification. Builds on our [SLIViT reproduction](/projects/slivit-3d-oct-glaucoma/).
+## Presenting at NeurIPS in Sydney
 
-A workshop paper from this project, ["Where to Predict in Retinal OCT? Anatomy-Guided Target Selection for I-JEPA"](https://openreview.net/forum?id=niWjFtDTPA), is published at the NeurIPS 2026 Workshop on GenAI for Health (GenAI4Health).
+I presented our work at the [GenAI for Health workshop](https://aihealth.ischool.utexas.edu/GenAI4HealthNeurips2026/) on 12 December. The thin band of retinal tissue in an optical coherence tomography (OCT) scan is a good starting point for explaining the project. If a model learns by predicting hidden patches, how much of its time does it spend predicting empty space?
 
-[View on GitHub](https://github.com/yfeng0206/I-JEPA_3D_OCT){: .btn .btn--primary}
-[Checkpoints on Hugging Face](https://huggingface.co/yfeng0206/ijepa-3d-oct-checkpoints){: .btn .btn--info}
+<figure class="poster-pair">
+  <img src="/assets/images/neurips-2026/oct-poster.jpg" width="1600" height="1403" alt="Gary explaining the experiments to an attendee in front of the retinal OCT poster.">
+  <img src="/assets/images/neurips-2026/poster-discussion.jpg" width="832" height="1023" alt="Gary talking through the poster with another attendee at NeurIPS in Sydney.">
+  <figcaption><a href="/writing/neurips-2026-retinal-oct/">Notes from the poster session</a> at ICC Sydney, December 2026.</figcaption>
+</figure>
 
-## Top-line Result
+## What we tested
 
-Best downstream glaucoma classifier: **0.8947 Test AUC** on the 3,000-volume held-out FairVision test split, from a fine-tuned MeanPool probe on an encoder pretrained with **anatomy-guided masking**, which biases I-JEPA's prediction targets onto the retinal band instead of scattering them uniformly.
+We kept the [I-JEPA](https://github.com/facebookresearch/ijepa) architecture and prediction objective fixed and varied how we selected the regions to hide. We trained on 600,000 2D OCT slices from [Harvard FairVision](https://github.com/Harvard-Ophthalmology-AI-Lab/FairVision). For the workshop comparison, we froze each encoder, pooled its features across each volume and trained a linear classifier for glaucoma.
 
-![Best downstream Test AUC: anatomy-guided masking 0.8947 vs random-masking I-JEPA 0.8878](/assets/images/ijepa-oracle-headline.png)
+In our original runs, rectangles placed using a simple image-brightness guide (CENTROID) reached a **test AUC of 0.8855**, compared with **0.8746** for uniform placement across 3,000 test volumes. Following tissue boundaries more closely did not consistently improve the result. The policies also differed in target area and visible context, and the original comparison used one training continuation per policy. Those differences limit what we can conclude about shape alone.
 
-Paired bootstrap, B=2000, on the Test split:
+The [preprint by Yunchu Feng, Wai Tak Lau and Kaveri A. Thakoor](https://arxiv.org/abs/2611.17586) describes the study. For a walkthrough, watch [I-JEPA Overview and OCT Inference](https://www.youtube.com/watch?v=wsn-pkinox8). This work builds on our [SLIViT reproduction](/projects/slivit-3d-oct-glaucoma/).
 
-| Regime | Probe | Random | Anatomy-guided | Δ | p |
+## Frozen and fine-tuned results
+
+The earlier **0.8947 test AUC** came from fine-tuning the CENTROID encoder with MeanPool. The corresponding random-placement MeanPool baseline reached 0.8868. The first row below gives the frozen comparison used in the workshop study.
+
+The paired bootstrap tests used 2,000 resamples of the test split. They capture test-set sampling uncertainty for the fitted models.
+
+| Regime | Probe | Random | CENTROID | Δ | p |
 |:-------|:------|:------:|:--------------:|:-:|:-:|
 | Frozen | MeanPool | 0.8746 | 0.8855 | +0.0109 | <0.0005 |
 | Fine-tune | MeanPool | 0.8868 | **0.8947** | +0.0079 | 0.001 |
 | Fine-tune | CrossAttnPool | 0.8872 | 0.8937 | +0.0065 | 0.009 |
 | Fine-tune | AttentiveProbe d=1 | 0.8878 | 0.8901 | +0.0023 | 0.26 (ns) |
 
-## The Contribution: Target Shape, Not Target Location
+## Earlier mask-shape experiments
 
-The novelty is **anatomy-shaped connected targets**, not the use of a segmentation prior in general. To make that precise we run two MIRAGE-guided arms that both put targets on the retina and differ only in target geometry:
+In a separate short experiment, we used MIRAGE to guide two target shapes. This comparison is documented in the [August engineering notes](/writing/anatomy-guided-masking-oct/).
 
 - `mirage_envelope` - MIRAGE places ordinary **rectangular** I-JEPA targets on the retina
 - `mirage_anatomy` - MIRAGE **shapes** connected, irregular targets to the tissue itself
 
-Both arms share identical weights through epoch 27 and diverge only over epochs 28-30:
+Both arms share identical weights through epoch 27 and then follow different masking policies for epochs 28-30.
 
 | Arm | Test AUC (5 probe seeds) |
 |:----|:------------------------:|
@@ -68,11 +69,11 @@ Both arms share identical weights through epoch 27 and diverge only over epochs 
 
 Delta +0.0054, Welch p=0.00219, Cohen's d=4.20. The arms fully separate: the worst anatomy seed (0.8578) still beats the best envelope seed (0.8542).
 
-The mechanism is **budget efficiency**. Rectangles must spend 5.4x more hidden budget on background to hide comparable retina (81.3 vs 15.0 background cells). Anatomy masking puts 72.1% of masked cells on tissue versus 30.7% for the rectangle envelope, at a comparable retinal budget.
+The policies used their masking budgets differently. In this comparison the rectangles hid 5.4 times as much background for comparable retinal coverage (81.3 vs 15.0 background cells). Anatomy masking puts 72.1% of masked cells on tissue versus 30.7% for the rectangle envelope, at a comparable retinal budget.
 
 ![Three-arm matched masking comparison](/assets/images/ijepa-masking-arms.png)
 
-A matched-area control (`random_matched`) isolates shape from area: at matched hidden count and context, anatomy places **3.0x** more targets on retina (98.3% vs 32.7%) with a 1.7% fallback rate.
+A matched-area control (`random_matched`) provides another comparison. At matched hidden count and context, anatomy places **3.0x** more targets on retina (98.3% vs 32.7%) with a 1.7% fallback rate.
 
 ## Two Negative Results Worth Reporting
 
@@ -93,7 +94,7 @@ Random-init ViT-B/16, 100 epochs SSL on 600K OCT slices, full 2x3 matrix on the 
 | Frozen probe | MeanPool | 2.3K | 0.8746 |
 | Frozen probe | AttentiveProbe d=1 | 7.17M | 0.8706 |
 
-**Finding:** under fine-tuning, probe architecture is irrelevant. AttentiveProbe (7.17M), CrossAttnPool (277K), and MeanPool (zero probe params, just a 2.3K linear head) all land within 0.001 Test AUC of each other (p > 0.6 pairwise, paired bootstrap B=2000). In the frozen regime CrossAttnPool is Pareto-optimal; under fine-tune, MeanPool is. Full matrix with confidence intervals in the [ablation analysis](https://github.com/yfeng0206/I-JEPA_3D_OCT/blob/main/docs/experiments/frozen/ablation_analysis.md).
+**In these runs**, the three fine-tuned probes scored similarly. AttentiveProbe (7.17M), CrossAttnPool (277K), and MeanPool (zero probe params, just a 2.3K linear head) all land within 0.001 Test AUC of each other (p > 0.6 pairwise, paired bootstrap B=2000). In the frozen regime CrossAttnPool is Pareto-optimal; under fine-tune, MeanPool is. Full matrix with confidence intervals in the [ablation analysis](https://github.com/yfeng0206/I-JEPA_3D_OCT/blob/main/docs/experiments/frozen/ablation_analysis.md).
 
 ![Probe-architecture ranking on ep100](/assets/images/ijepa-probe-ranking.png)
 
@@ -114,7 +115,7 @@ One trap worth flagging: the `-lowest-pretrain-loss-*` checkpoints are **not** b
 - Phase 1 (done): Random-init I-JEPA SSL → frozen probe + fine-tune evaluation
 - Phase 2 (done): Probe-architecture ablations (2x3 matrix with bootstrap CI)
 - Phase 3 (done): Interpretability (occlusion attribution, OD/OS mirror test, fp16 precision fix)
-- Masking strategy (done): anatomy-guided masking beats random, frozen +0.011 (p<0.0005) and fine-tune +0.008 (p=0.001); matched-budget and rectangle-envelope controls isolate target shape
+- Masking strategy (done): anatomy-guided masking beats random, frozen +0.011 (p<0.0005) and fine-tune +0.008 (p=0.001); the workshop study explores how target shape, location and context interact
 - Phase 4 (in progress): Foundation-model baselines on the same Test split (DINOv3, OCTCube)
 - Phase 5 (planned): 3D-aware SSL extension (multi-view / axial)
 
