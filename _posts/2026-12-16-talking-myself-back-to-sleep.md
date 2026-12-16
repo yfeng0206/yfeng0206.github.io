@@ -10,6 +10,8 @@ teaser: /assets/images/morning/brain-at-sunrise.jpg
 image: /assets/images/morning/brain-at-sunrise.jpg
 ---
 
+<p class="caption">I used AI to rephrase my writing.</p>
+
 <figure>
   <img src="/assets/images/morning/brain-at-sunrise.jpg" width="1440" height="686" alt="An engraved blue brain resting on a striped pillow as an orange sun rises behind it.">
 </figure>
