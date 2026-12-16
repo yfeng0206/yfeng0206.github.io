@@ -4,15 +4,13 @@
   venue_short: "Workshop poster"
   year: 2026
   role: "first author and presenter"
-  url: "https://openreview.net/forum?id=niWjFtDTPA"
-  link_label: "OpenReview"
+  url: /research/ijepa-3d-oct/
+  link_label: "Project"
   links:
-    - title: "Project"
-      url: /research/ijepa-3d-oct/
-    - title: "Poster session"
-      url: /writing/neurips-2026-retinal-oct/
-    - title: "Video"
-      url: "https://www.youtube.com/watch?v=wsn-pkinox8"
+    - title: "Interactive demo"
+      url: /research/ijepa-3d-oct/#demo
+    - title: "OpenReview"
+      url: "https://openreview.net/forum?id=niWjFtDTPA"
     - title: "arXiv"
       url: "https://arxiv.org/abs/2611.17586"
     - title: "Code"

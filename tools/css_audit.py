@@ -1,7 +1,8 @@
 import io, re, glob, os, pathlib
 
 ROOT = str(pathlib.Path(__file__).resolve().parent.parent)
-css = io.open(os.path.join(ROOT, "assets", "css", "main.scss"), encoding="utf-8").read()
+css = "\n".join(path.read_text(encoding="utf-8") for path in
+                (pathlib.Path(ROOT) / "assets" / "css").glob("*css"))
 
 used = set()
 for p in glob.glob(os.path.join(ROOT, "_layouts", "*.html")) + \

@@ -21,8 +21,10 @@ layout: default
   </p>
   {%- endif %}
 
+  {%- unless page.section == 'blog' %}
   <nav class="post-nav">
     {%- if page.previous %}<a class="pn prev" href="{{ page.previous.url | relative_url }}"><span>Previous</span>{{ page.previous.title }}</a>{% endif %}
-    {%- if page.next %}<a class="pn next" href="{{ page.next.url | relative_url }}"><span>Next</span>{{ page.next.title }}</a>{% endif %}
+    {%- if page.next and page.next.section != 'blog' %}<a class="pn next" href="{{ page.next.url | relative_url }}"><span>Next</span>{{ page.next.title }}</a>{% endif %}
   </nav>
+  {%- endunless %}
 </article>

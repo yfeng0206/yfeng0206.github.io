@@ -1,0 +1,180 @@
+---
+layout: default
+---
+{% assign study = site.data.oct %}
+{% assign scan = '/assets/images/oct/scan.png' | relative_url %}
+<header class="oct-nav">
+  <div class="oct-width">
+    <a class="oct-brand" href="#main" aria-label="OCT-JEPA project home">
+      <svg width="38" height="30" viewBox="0 0 38 30" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true">
+        <path d="M1 9C15 2 20 16 37 5M1 15C15 8 20 22 37 11M1 21C15 14 20 28 37 17"/>
+      </svg>OCT-JEPA
+    </a>
+    <nav aria-label="Project"><a href="#demo">Explorer</a><a href="#results">Results</a><a href="#poster">NeurIPS</a><a href="{{ '/' | relative_url }}">Gary Feng <span aria-hidden="true">↗</span></a></nav>
+  </div>
+</header>
+<main id="main">
+  <section class="oct-width oct-hero" aria-labelledby="study-title">
+    <div>
+      <p class="oct-kicker">NeurIPS 2026 <span>/</span> GenAI for Health Workshop</p>
+      <h1 id="study-title">Where to predict<br>in retinal OCT?</h1>
+      <p class="oct-subtitle">Anatomy-guided target selection for I&#8209;JEPA</p>
+      <p class="oct-authors"><a href="{{ '/' | relative_url }}">Yunchu Feng</a><sup>1</sup><span>Wai Tak Lau<sup>2</sup></span><span>Kaveri A. Thakoor<sup>2</sup></span></p>
+      <p class="oct-affiliations"><sup>1</sup> University of Pennsylvania &nbsp; <sup>2</sup> Columbia University</p>
+      <div class="oct-actions">
+        <a href="#demo" class="oct-primary">Explore masks <span aria-hidden="true">↓</span></a>
+        <a href="{{ page.paper }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v6h5M9 13h6m-6 4h6"/></svg>Paper</a>
+        <a href="{{ page.code }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5m-3-13-4 16"/></svg>Code</a>
+        <a href="{{ page.video }}" data-video><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg>Video</a>
+      </div>
+    </div>
+    <figure class="oct-cover">
+      <div class="oct-scan" id="cover-scan" role="img" aria-label="Four overlapping prediction targets on a retinal OCT scan, guided by image brightness.">
+        <img src="{{ scan }}" width="256" height="256" alt="" fetchpriority="high">
+      </div>
+      <figcaption>
+        <span>Centroid</span>
+        <div role="group" aria-label="Preview the Centroid method" data-controls="preview">
+          <button type="button" data-value="scan" aria-pressed="false">Scan</button>
+          <button type="button" data-value="guide" aria-pressed="false">Guide</button>
+          <button type="button" data-value="targets" aria-pressed="true">Targets</button>
+        </div>
+      </figcaption>
+    </figure>
+  </section>
+  <section class="oct-band" id="demo" aria-labelledby="demo-title">
+    <div class="oct-width">
+      <p class="oct-kicker">01 <span>/</span> Interactive figure</p>
+      <h2 id="demo-title">What should the model predict?</h2>
+      <p class="oct-lead">The bright band in this optical coherence tomography (OCT) scan is the retina. We hide parts of the scan and ask I-JEPA to predict their features from what it can still see. Compare where the four colored targets land, then choose a scan to try the slider.</p>
+      <div class="oct-demo" hidden>
+        <div class="oct-toolbar">
+          <div class="oct-switch" role="group" aria-label="Comparison view" data-controls="view">
+            <button type="button" data-value="split" aria-pressed="false">Slider</button>
+            <button type="button" data-value="all" aria-pressed="true">All five</button>
+          </div>
+          <div class="oct-switch" role="group" aria-label="Show on scan" data-controls="layer">
+            <button type="button" data-value="guide" aria-pressed="false">Guide</button>
+            <button type="button" data-value="targets" aria-pressed="true">Targets</button>
+          </div>
+        </div>
+        <div id="split-view">
+          <div>
+            <div class="oct-scan" id="comparison">
+              <img src="{{ scan }}" width="256" height="256" loading="lazy" alt="Retinal OCT cross section. Drag horizontally to reveal the selected illustration.">
+              <div id="reveal-layer" aria-hidden="true"></div>
+              <span class="oct-tag">Scan</span><span class="oct-tag" id="layer-label">Centroid</span>
+              <span id="divider" aria-hidden="true"><span>‹&nbsp;›</span></span>
+              <input type="range" min="0" max="100" value="36" aria-label="Original scan width" aria-describedby="slide-help">
+            </div>
+            <p id="slide-help">Drag the divider or use the arrow keys to reveal the overlay.</p>
+          </div>
+          <div class="oct-options">
+            <p class="oct-kicker">Masking strategy</p>
+            <div role="group" aria-label="Masking strategy" data-controls="method">
+              {% for method in study.methods %}
+              <button type="button" data-value="{{ method.id }}" aria-pressed="{% if method.id == 'CENTROID' %}true{% else %}false{% endif %}">
+                <span class="oct-scan" aria-hidden="true"><img src="{{ scan }}" loading="lazy" width="256" height="256" alt=""></span>
+                <span>{{ method.name }}<small>{{ method.label }}</small></span>
+              </button>
+              {% endfor %}
+            </div>
+            <p id="method-note" aria-live="polite"></p>
+          </div>
+        </div>
+        <div id="all-view" hidden>
+          {% for method in study.methods %}
+          <button type="button" data-method="{{ method.id }}" aria-label="Inspect {{ method.name }} in slider">
+            <span class="oct-scan"><img src="{{ scan }}" width="256" height="256" loading="lazy" alt=""></span>
+            <strong>{{ method.name }}</strong><small>{{ method.label }}</small>
+          </button>
+          {% endfor %}
+          <p>Choose a scan to inspect it in the slider.</p>
+        </div>
+        <p id="layer-key" aria-live="polite"></p>
+      </div>
+      <noscript><p><a href="https://arxiv.org/html/2611.17586v1#S0.F1">See the five masking strategies in Figure 1 of our paper.</a></p></noscript>
+      <p class="oct-caption">Adapted from <a href="https://arxiv.org/html/2611.17586v1#S0.F1">Figure 1</a>. The overlays illustrate how targets are chosen before batching. This demo runs without model inference. Soft guide shading approximates the published figure. The scan is a resized grayscale crop from <a href="https://arxiv.org/abs/2312.08255v3">Kulyabin et al., OCTDL, Fig. 1</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
+    </div>
+  </section>
+  <section class="oct-width oct-section" id="results" aria-labelledby="results-title">
+    <p class="oct-kicker">02 <span>/</span> FairVision results</p>
+    <h2 id="results-title">How much guidance helped?</h2>
+    <div class="oct-results">
+      <div>
+        <p>We trained I-JEPA on 600,000 retinal slices from <a href="https://github.com/Harvard-Ophthalmology-AI-Lab/FairVision">FairVision</a>. Starting from the same checkpoint at epoch 25, we changed how the model picked its targets.</p>
+        <p>We then froze each encoder, averaged its features across each volume and trained a linear classifier for glaucoma. We tested it on 3,000 held-out volumes.</p>
+        <p>At epoch 100, <strong>Centroid reached 0.8855 AUC</strong>, compared with 0.8746 for Random. The brightness guide needed no segmentation model. Following the tissue more closely didn’t consistently improve the result.</p>
+      </div>
+      <div class="oct-plot">
+        <div class="oct-toolbar">
+          <span>Test AUC</span>
+          <div class="oct-switch" role="group" aria-label="Training epoch" data-controls="epoch">
+            {% for epoch in study.epochs %}<button type="button" data-value="{{ epoch }}" aria-label="Epoch {{ epoch }}" aria-pressed="{{ forloop.last }}">{{ epoch }}</button>{% endfor %}
+          </div>
+        </div>
+        <p id="epoch-label" aria-live="polite">Epoch 100 · Higher AUC is better</p>
+        {% for epoch in study.epochs %}
+          {% assign position = forloop.index0 %}
+          <table aria-label="Test AUC at epoch {{ epoch }}" data-epoch="{{ epoch }}">
+            <caption>Epoch {{ epoch }}</caption>
+            <thead><tr><th>Strategy</th><th><span>0.85</span><span>0.89</span></th><th>AUC</th></tr></thead>
+            <tbody>
+            {% for method in study.methods %}
+              {% assign score = method.auc[position] %}
+              <tr><th scope="row">{{ method.name }}</th>
+                <td>{% if score %}<span style="left:{{ score | times: 2500 | minus: 2125 }}%"></span>{% endif %}</td>
+                <td>{% if score %}{{ score }}{% else %}N/A{% endif %}</td></tr>
+            {% endfor %}
+            </tbody>
+          </table>
+        {% endfor %}
+        <p class="oct-caption">Original runs from <a href="https://arxiv.org/html/2611.17586v1#S5.T2">Table 2</a>. No epoch 100 result was reported for Anatomy-v2. The paper used fp32 for Anatomy-v2 and Cover, and fp16 for the other rows.</p>
+      </div>
+    </div>
+    <p class="oct-caption">The paired difference between Centroid and Random at epoch 100 was +1.09 percentage points (95% CI +0.57 to +1.60). This interval reflects variation across test cases. Each original strategy had one training run, and the masks also changed how much context remained visible. <a href="https://arxiv.org/html/2611.17586v1#S5.SS3">Additional runs and controls</a></p>
+  </section>
+  <section class="oct-band" id="poster" aria-labelledby="poster-title">
+    <div class="oct-width">
+      <p class="oct-kicker">03 <span>/</span> Sydney, 12 December 2026</p>
+      <h2 id="poster-title">Presenting at NeurIPS</h2>
+      <p class="oct-lead">At the <a href="https://aihealth.ischool.utexas.edu/GenAI4HealthNeurips2026/">GenAI for Health workshop</a>, I started with the scan in the top left of our poster. If you put a rectangle down at random, how often would you end up asking the model to predict mostly empty space?</p>
+      <figure class="oct-photos">
+        <img src="/assets/images/neurips-2026/oct-poster.jpg" width="1600" height="1403" loading="lazy" alt="Gary Feng explaining the retinal OCT experiments to an attendee in front of the poster.">
+        <img src="/assets/images/neurips-2026/poster-discussion.jpg" width="832" height="1023" loading="lazy" alt="Gary discussing the masking strategies with another attendee at ICC Sydney.">
+      </figure>
+      <p class="oct-lead">The harder question was how much tissue to leave visible. Imagine trying to guess a missing word. You might get the whole paragraph to work with, or just three words. Moving a mask can change the clues just as much as it changes what’s missing.</p>
+      <div class="oct-links"><a href="{{ page.workshop }}">Workshop paper on OpenReview ↗</a><a href="{{ page.video }}" data-video>Watch my I-JEPA walkthrough ↗</a></div>
+    </div>
+  </section>
+  <section class="oct-width oct-section" aria-labelledby="notes-title">
+    <p class="oct-kicker">04 <span>/</span> Further reading</p>
+    <h2 id="notes-title">Behind the experiments</h2>
+    <details id="notes"><summary>Mask shape, controls and fine-tuning</summary>
+      <div class="prose">{{ content }}</div>
+    </details>
+    <details id="training-log"><summary>Early training log <span>March 2026</span></summary>
+      {% capture log_text %}{% include oct-training-log.md %}{% endcapture %}
+      <div class="prose">{{ log_text | markdownify }}</div>
+    </details>
+    <details id="citation"><summary>Cite the preprint</summary>
+      <pre><code>@misc{feng2026where,
+  title = {Where to Predict in Retinal {OCT}? Anatomy-Guided Target Selection for {I-JEPA}&#125;,
+  author = {Feng, Yunchu and Lau, Wai Tak and Thakoor, Kaveri A.},
+  year = {2026},
+  eprint = {2611.17586},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2611.17586}
+}</code></pre>
+    </details>
+    <div class="oct-links"><a href="{{ page.paper }}">Full paper ↗</a><a href="{{ page.code }}">GitHub ↗</a><a href="https://huggingface.co/yfeng0206/ijepa-3d-oct-checkpoints">Checkpoints by request ↗</a></div>
+  </section>
+</main>
+<footer class="oct-width oct-foot"><a href="{{ '/research/' | relative_url }}">← Gary Feng’s research</a><a href="#main">Back to top ↑</a></footer>
+<dialog id="walkthrough" aria-labelledby="video-heading">
+  <div class="oct-toolbar"><h2 id="video-heading">I-JEPA overview and OCT inference</h2><form method="dialog"><button aria-label="Close video">✕</button></form></div>
+  <div id="player"></div>
+  <a href="{{ page.video }}">Watch on YouTube ↗</a>
+</dialog>
+<script id="oct-data" type="application/json">{{ site.data.oct_masks | jsonify }}</script>
+<script id="oct-methods" type="application/json">{{ study.methods | jsonify }}</script>
