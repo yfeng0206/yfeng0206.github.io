@@ -30,67 +30,134 @@ The feeling went away almost immediately.
 
 What I found weird was that I had to put it into words. I already knew why I wanted to sleep. Somehow I was the one making the argument, the one who needed convincing, and the one watching this whole conversation happen.
 
-## What I meant by “conscious”
+## How many parts of my mind are there?
 
-My first thought was that my subconscious had reminded me about work and my conscious mind had talked it into letting me sleep. Then I wondered where to put the part of me that was observing all this.
+My first explanation was that my subconscious had reminded me about the work and my conscious mind had talked it into letting me sleep.
 
-I was already up to three parts of my mind, and I hadn’t even looked into how the brain works yet.
+Then who was watching the two of them? Did I need a third part for that?
 
-I think the words I knew had a lot to do with that. Once I’d settled on *conscious* and *subconscious*, I was trying to figure out which things went into which category. It took me a while to question the categories themselves.
+And where would I put the desire to get rid of the anxiety? I hadn’t decided to want that any more than I’d decided to feel anxious.
+
+I was already dividing my brain into parts, and I hadn’t even looked into how the brain works yet. I’d started with two words I knew, *conscious* and *subconscious*, and was trying to fit everything that happened into one or the other.
+
+## Why did I think of an orange?
 
 Try thinking of a fruit.
 
-When I tried it, I thought of an orange. My immediate reaction was, *Well, of course I did. I just had orange juice this morning.*
+When I did this, I thought of an orange. My immediate reaction was, *Well, of course I did. I just had orange juice this morning.*
 
 <figure>
   <img src="/assets/images/morning/orange-and-memory.jpg" width="1440" height="600" loading="lazy" alt="A curl of peel runs from an orange beside a glass of juice into a fold of the brain.">
 </figure>
 
-There’s [an experiment](https://pubmed.ncbi.nlm.nih.gov/40526216/) where people recalled personal memories and then named examples of things in a category. What they’d remembered influenced which examples they gave. So the orange juice seems like a reasonable guess.
+If you’d asked me a second earlier which fruit I was going to think of, I couldn’t have told you. And when I tried to remember the order of events, I got stuck. Had I remembered drinking the juice and then thought of an orange? Or did I remember the juice when I went looking for an explanation?
 
-But if you’d asked me a second earlier which fruit I was going to think of, I couldn’t have told you. I didn’t see my mind go through a list of fruits and settle on an orange. By the time I had anything to observe, the orange was already there.
+I found [an experiment](https://pubmed.ncbi.nlm.nih.gov/40526216/) that came surprisingly close to this. Researchers gave people words to help them recall personal memories. Later, when the participants were asked to name examples of things in a category, the memories they’d recalled influenced which examples they gave.
 
-That’s where language was getting in my way. If you asked me, “Were you conscious of the thought?” I’d say yes. If you asked me, “Did you consciously choose to think it?” I’d say no. I’d been using almost the same word to ask two different questions.
+So I still think the orange juice is a pretty good explanation. I just didn’t get to watch my brain make the connection. By the time there was anything for me to observe, the orange was already there.
 
-I did eventually look into the brain research. [One analysis of brain imaging studies](https://pubmed.ncbi.nlm.nih.gov/25931002/) found that thinking about personal goals, imagining the future and letting your mind wander all involve some of the same brain regions. I’m a little more hesitant now to give every experience its own part of the brain.
+That helped me figure out what was bothering me about the word *conscious*. I was perfectly conscious of the thought. I hadn’t consciously chosen it.
 
-## What I thought the anxiety meant
+I could say the same thing about the work. The difference was that I could let the orange come and go quite happily. Why did the thought about work feel like it needed an answer?
 
-If I told my mom and dad what I was worried about, I can imagine them saying, “Why are you even worrying about that?”
+## Why does this matter so much to me?
 
-I might have to spend a while explaining to them why it’s such a big deal. What’s funny is that I didn’t have to spend any time explaining it to myself.
+If you’d asked me why I felt anxious, I would’ve said, “Well, I have work to finish.”
 
-It’s easy for me to see how my parents’ view of the world shapes their reaction. It’s much harder to see how mine shapes my own. To me, the thing just *is* urgent.
+But if I told my mom and dad what the work was, I can imagine them saying, “Why are you even worrying about that?”
 
-That morning, though, I managed to disagree with myself. If you’d asked me why I was anxious, I would’ve said, “Well, I have work to finish.” A few seconds later I had exactly the same amount of work to finish, and I felt fine.
+I might have to spend a while explaining to them why it mattered. I hadn’t had to explain any of that to myself.
+
+It’s easy for me to see how my parents’ view of the world shapes their reaction. It’s much harder to see my own worldview at work. To me, the thing just *is* urgent.
+
+And once I’m anxious, I can use the feeling itself as evidence. If it could wait, why would I be this worried about it?
 
 <figure class="loop-figure">
   <img src="/assets/images/morning/worry-loop.svg" width="420" height="248" loading="lazy" alt="Thinking I need to work now makes me anxious. If I take the anxiety as evidence of urgency, the thought gets stronger.">
-  <figcaption>Sometimes the more anxious I feel, the more convinced I am that I need to do something right away.</figcaption>
+  <figcaption>How a worry can feed on itself. I take the anxiety as evidence that the work is urgent.</figcaption>
 </figure>
 
-Looking back, I think I’d taken the anxiety to mean *I need to get up and do this now*. I can also read it as *I care about getting this done*. There’s quite a difference between those two when you’re lying in bed.
+The trouble with my explanation was that a few seconds later I had exactly the same amount of work left to do and I felt fine.
 
-Psychologists call it [cognitive reappraisal](https://pubmed.ncbi.nlm.nih.gov/37221088/) when you change how you understand a situation and that changes how you feel about it. I’m piecing that explanation together now. All I knew at the time was that I’d given myself an answer and the feeling had gone away.
+I started wondering how I’d come to care so much about finishing this particular piece of work in the first place.
 
-## Which desire gets to decide?
+## Where does desire come from?
 
-I sometimes wish I could just switch off the desire to get things done. Then I realize that even wanting to get rid of a desire is a desire. I want to be left in peace.
+I decided to look into the neuroscience of desire. I figured hunger would be a relatively easy place to start.
 
-I think about this when I see an ad. I can explain exactly what the ad is doing to make me want to buy something and still want to buy it. Somebody who knows what I want can use that to influence what I do.
+I don’t calculate how much energy I’ve used since breakfast and decide it’s time to feel hungry. The [brainstem and hypothalamus](https://pmc.ncbi.nlm.nih.gov/articles/PMC9721532/) help process signals from the gut about hunger and fullness.
 
-I figure I can do that for myself, too. I don’t have much say in which desire shows up first, but I do have some say in how I rank them. What I want most right this second might be pretty far down my list if I think about what I want in the long run.
+What surprised me was how quickly the brain could respond to something *outside* the body. In [a study in mice](https://pubmed.ncbi.nlm.nih.gov/25703096/), researchers recorded the activity of two groups of neurons in the hypothalamus involved in feeding. As soon as the hungry mice detected food, the activity of those neurons changed. The mice hadn’t eaten a bite yet.
 
-That morning it seemed like I had to choose between sleeping and getting my work done. But what I cared about most was doing the work well. Once I put that first, I could use the very same desire that was keeping me awake to convince myself to go back to sleep.
+That still left me with the question of how I weighed my desire to work against my desire to sleep. I started reading about how researchers measure what something is worth to us.
 
-I could take that a step further and set aside time for the work the night before. That way, when I tell myself I’ll do it later, I actually know when *later* is.
+In [one experiment](https://pubmed.ncbi.nlm.nih.gov/17982449/), people chose between money they could have right away and a larger amount they’d have to wait for. How much extra would someone have to offer you to make it worth waiting a month? I’d have to think about it.
+
+Activity in several brain regions, including the ventral striatum and the medial prefrontal cortex, tracked how much the delayed payment was worth to each person. Two people could be looking at exactly the same offer and valuing it quite differently.
+
+I started wondering how much say I have in what I want. I can watch an ad, explain exactly what the marketing is doing to make me want to buy something, and still want to buy it.
+
+I could be halfway through explaining how the ad works on me and already be thinking about which color I’d get.
+
+## Who’s doing the observing?
+
+Thinking about your own thinking is part of what psychologists call *metacognition*. While I was reading about it, I came across a more specific term. [Meta-awareness](https://pubmed.ncbi.nlm.nih.gov/21684189/) is when you notice what’s going on in your own mind as it happens.
+
+I was curious how you’d even design an experiment around that. In [one study](https://pubmed.ncbi.nlm.nih.gov/21782031/), 14 people who practiced meditation focused on their breathing inside a brain scanner. Whenever they realized their minds had wandered, they pressed a button and went back to their breathing.
+
+Think about when you’d press that button. You could spend a good minute thinking about what to have for lunch before it occurred to you that you were supposed to be thinking about your breathing.
+
+The researchers could use the button press to estimate when you *noticed* your mind had wandered. When did you start thinking about lunch? That’s a much trickier question.
+
+I tried imagining myself with a button I was supposed to press just before the orange popped into my head. How would I have known when to press it?
+
+The researchers found activity in parts of the brain’s *default mode network* during mind wandering. Around the time people noticed it, they saw activity in parts of another network called the *salience network*.
+
+I’d come across the default mode network elsewhere, too. [An analysis of brain imaging studies](https://pubmed.ncbi.nlm.nih.gov/25931002/) found some overlap in the areas involved in mind wandering, imagining the future and thinking about personal goals. I could see how a goal I cared about might come up while I was lying there with absolutely no intention of working.
+
+I’d started out asking whether there was a third part of me watching the other two. The button experiment gave me a way to think about observing as something my brain can *do*. Whether that means there’s a separate observer in there is a question I’m still thinking about.
+
+## How did I convince myself?
+
+After all that reading, I went back to what I’d actually said to myself.
+
+*Let me sleep a little longer. I’ll have more energy to work on it when I get up.*
+
+I’d originally imagined the logical part of my brain calming down the emotional part. Then I tried to come up with an argument for getting out of bed.
+
+*If I get up and finish it now, I’ll have the rest of the day to myself.*
+
+That sounds perfectly reasonable to me, too. So why did I come up with the first argument?
+
+Well, I really wanted to go back to sleep. By the time I started reasoning, I already had a pretty strong preference for what I wanted the answer to be. Once I’d come up with an answer I believed, the anxiety went away.
 
 <figure class="loop-figure">
   <img src="/assets/images/morning/rest-loop.svg" width="420" height="300" loading="lazy" alt="The reminder made me anxious. Wanting to sleep prompted me to reason that rest would help me work later. The reminder felt less urgent, and the anxiety eased.">
+  <figcaption>The feedback loop I noticed that morning. How I felt shaped my reasoning, and my reasoning changed how I felt.</figcaption>
 </figure>
 
-At first I would’ve said the logical part of my brain calmed down the emotional part. But I could just as easily have told myself, *If I get up and finish it now, I’ll have the rest of the day to myself.* That sounds perfectly logical to me, too.
+There’s a name for changing how you feel by reconsidering what a situation means. Psychologists call it [cognitive reappraisal](https://pubmed.ncbi.nlm.nih.gov/37221088/).
 
-I suspect the fact that I really wanted to go back to sleep had a lot to do with which argument I came up with. That’s the feedback loop I find so fascinating. How I felt shaped my reasoning, and my reasoning changed how I felt.
+I found [an analysis of 48 brain imaging studies](https://pubmed.ncbi.nlm.nih.gov/23765157/) on what happens when people do this. Researchers consistently saw activity in parts of the frontal and parietal lobes involved in guiding our thinking, along with changes in the amygdala, which helps us respond to emotionally significant events.
 
-I still don’t know who I was talking to. But by the time I was done, I could think *I still have work to finish* without hearing *get up*.
+What interested me most was that they also saw activity in areas of the temporal lobe involved in understanding meaning. The researchers suggested that one way we regulate an emotion is by changing our interpretation of what brought it on.
+
+I can’t tell you what my own neurons were doing that morning. But when I went back over the conversation, I realized I’d added a word somewhere along the way.
+
+I’d gone from *I still have work to finish* to *I have to finish it now*. The word *now* wasn’t even in the original thought. Once I could see how sleeping a little longer would help me get the work done, I was quite happy to let it wait.
+
+## What I took away from all this
+
+I ended up spending considerably more time thinking about going back to sleep than I’d planned. Three things have stayed with me.
+
+**First, I have some say in how I rank my desires.** Even wanting to get rid of all my desires is a desire. I want some peace and quiet. If an advertiser can use what I want to influence what I do, I figure I can do that for myself, too.
+
+That morning I wanted to sleep and I wanted to get my work done. What mattered most to me in the long run was doing the work well. Once I put that first, the very thing keeping me awake gave me a reason to sleep.
+
+**Second, the words I know can limit the questions I ask.** I’d barely started thinking about my mind before I’d divided it into the conscious and the subconscious. I got a lot further once I started asking what I’d chosen, what I’d noticed and what I was only able to explain afterward.
+
+**Third, what a feeling means to me can change.** I’d been thinking about how my parents and I could look at the same situation and see it differently. Then I realized I’d done that all by myself, a few seconds apart. I could think *I still have work to finish* without hearing *get up*.
+
+I still find it fascinating that in the space of a few seconds my brain could come up with a concern, make an argument, find its own argument convincing and then get curious about how it had done all that.
+
+All I wanted was a little more sleep.
