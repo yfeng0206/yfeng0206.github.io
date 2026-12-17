@@ -26,15 +26,17 @@ The best way I can describe the anxiety is that it felt like somebody had asked 
 
 *Let me sleep a little longer. I’ll have more energy to work on it when I get up.*
 
-The feeling went away almost immediately.
+The anxiety went away almost immediately, and I fell back asleep.
 
-What I found weird was that I had to put it into words. I already knew why I wanted to sleep. Somehow I was the one making the argument, the one who needed convincing, and the one watching this whole conversation happen.
+When I got up later, I kept wondering why I’d had to put that into words. I already knew why I wanted to sleep. Somehow I was the one making the argument, the one who needed convincing, and the one watching this whole conversation happen.
 
 ## How many parts of my mind are there?
 
 My first explanation was that my subconscious had reminded me about the work and my conscious mind had talked it into letting me sleep.
 
 Then who was watching the two of them? Did I need a third part for that?
+
+That got me wondering how many “parts” of the brain there really are. Was I describing separate systems in my brain, or was I just giving each thing I’d noticed a part of its own?
 
 And where would I put the desire to get rid of the anxiety? I hadn’t decided to want that any more than I’d decided to feel anxious.
 
@@ -60,7 +62,7 @@ That helped me figure out what was bothering me about the word *conscious*. I wa
 
 I could say the same thing about the work. The difference was that I could let the orange come and go quite happily. Why did the thought about work feel like it needed an answer?
 
-## Why does this matter so much to me?
+## Why did unfinished work make me anxious?
 
 If you’d asked me why I felt anxious, I would’ve said, “Well, I have work to finish.”
 
@@ -83,7 +85,7 @@ I started wondering how I’d come to care so much about finishing this particul
 
 ## Where does desire come from?
 
-I decided to look into the neuroscience of desire. I figured hunger would be a relatively easy place to start.
+I decided to look into the neuroscience of desire. Where exactly in the brain does the feeling of wanting something come from? I figured hunger would be a good place to start.
 
 I don’t calculate how much energy I’ve used since breakfast and decide it’s time to feel hungry. The [brainstem and hypothalamus](https://pmc.ncbi.nlm.nih.gov/articles/PMC9721532/) help process signals from the gut about hunger and fullness.
 
@@ -101,7 +103,19 @@ I could be halfway through explaining how the ad works on me and already be thin
 
 ## Who’s doing the observing?
 
-Thinking about your own thinking is part of what psychologists call *metacognition*. While I was reading about it, I came across a more specific term. [Meta-awareness](https://pubmed.ncbi.nlm.nih.gov/21684189/) is when you notice what’s going on in your own mind as it happens.
+Sometimes it feels like I’m sitting in a movie theater somewhere inside my head. My eyes are the screen, and I’m watching my own life play out in front of me.
+
+I can even observe myself thinking about what I’m observing.
+
+<figure>
+  <img src="/assets/images/morning/observer-cinema.jpg" width="1440" height="686" loading="lazy" alt="A lone viewer in a dark cinema looks through two eye-shaped openings at rumpled bedcovers and the sun rising over a city.">
+</figure>
+
+But I think there’s a trap in imagining consciousness this way. If there’s a little version of me sitting inside my head watching everything, who’s sitting inside his head watching what he sees? I could keep going forever.
+
+The more I read, the more I wondered whether that sense of a separate observer was an illusion. I could make sense of a lot of what happened that morning as a feedback loop. A thought made me anxious, the anxiety gave me a reason to answer the thought, and my answer changed how I felt. Even noticing that I was going through all this could affect what I did next.
+
+Thinking about our own thinking is part of what psychologists call *metacognition*. A more specific term I came across was [*meta-awareness*](https://pubmed.ncbi.nlm.nih.gov/21684189/), the experience of noticing what’s going on in your own mind as it happens.
 
 I was curious how you’d even design an experiment around that. In [one study](https://pubmed.ncbi.nlm.nih.gov/21782031/), 14 people who practiced meditation focused on their breathing inside a brain scanner. Whenever they realized their minds had wandered, they pressed a button and went back to their breathing.
 
@@ -117,9 +131,11 @@ I’d come across the default mode network elsewhere, too. [An analysis of brain
 
 I’d started out asking whether there was a third part of me watching the other two. The button experiment gave me a way to think about observing as something my brain can *do*. Whether that means there’s a separate observer in there is a question I’m still thinking about.
 
-## How did I convince myself?
+## How does reasoning change how we feel?
 
-After all that reading, I went back to what I’d actually said to myself.
+If I’d had one of those buttons by my bed, I could’ve pressed it when I noticed I was thinking about work. A few seconds later, I could’ve pressed it again when the anxiety went away.
+
+What had changed between those two moments? All I’d done was tell myself something I already knew.
 
 *Let me sleep a little longer. I’ll have more energy to work on it when I get up.*
 
@@ -146,18 +162,20 @@ I can’t tell you what my own neurons were doing that morning. But when I went 
 
 I’d gone from *I still have work to finish* to *I have to finish it now*. The word *now* wasn’t even in the original thought. Once I could see how sleeping a little longer would help me get the work done, I was quite happy to let it wait.
 
-## What I took away from all this
+## What I learned from talking myself back to sleep
 
-I ended up spending considerably more time thinking about going back to sleep than I’d planned. Three things have stayed with me.
+I may have overthought this a little. I did end up writing a whole blog post about going back to sleep. But three things have stayed with me.
 
 **First, I have some say in how I rank my desires.** Even wanting to get rid of all my desires is a desire. I want some peace and quiet. If an advertiser can use what I want to influence what I do, I figure I can do that for myself, too.
 
-That morning I wanted to sleep and I wanted to get my work done. What mattered most to me in the long run was doing the work well. Once I put that first, the very thing keeping me awake gave me a reason to sleep.
+When I catch myself overthinking something, telling myself to *stop overthinking* still leaves me with the question that was bothering me in the first place. Sometimes I can talk myself out of it by working backward from what I want. If I want to do a good job tomorrow, am I going to do a better job if I lie here worrying about it for another hour?
+
+I hadn’t thought of self-control that way before. That morning, what I wanted most was to do the work well. Once I saw how getting some rest would help, the very desire that had kept me awake gave me a reason to sleep.
 
 **Second, the words I know can limit the questions I ask.** I’d barely started thinking about my mind before I’d divided it into the conscious and the subconscious. I got a lot further once I started asking what I’d chosen, what I’d noticed and what I was only able to explain afterward.
 
 **Third, what a feeling means to me can change.** I’d been thinking about how my parents and I could look at the same situation and see it differently. Then I realized I’d done that all by myself, a few seconds apart. I could think *I still have work to finish* without hearing *get up*.
 
-I still find it fascinating that in the space of a few seconds my brain could come up with a concern, make an argument, find its own argument convincing and then get curious about how it had done all that.
+I still find it fascinating that in the space of a few seconds my brain could come up with a concern, make an argument and find its own argument convincing. Then, when I woke up again, it wanted to know how it had done that.
 
 All I wanted was a little more sleep.
